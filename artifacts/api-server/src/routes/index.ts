@@ -1,8 +1,42 @@
 import { Router, type IRouter } from "express";
 import healthRouter from "./health";
+import authRouter from "./auth";
+import dashboardRouter from "./dashboard";
+import departmentsRouter from "./departments";
+import employeesRouter from "./employees";
+import attendanceRouter from "./attendance";
+import leavesRouter from "./leaves";
+import payrollRouter from "./payroll";
+import productsRouter from "./products";
+import customersRouter from "./customers";
+import salesRouter from "./sales";
+import invoicesRouter from "./invoices";
+import suppliersRouter from "./suppliers";
+import purchasesRouter from "./purchases";
+import leadsRouter from "./leads";
+import projectsRouter from "./projects";
+import tasksRouter from "./tasks";
+import ticketsRouter from "./tickets";
 
 const router: IRouter = Router();
 
 router.use(healthRouter);
+router.use("/auth", authRouter);
+router.use("/dashboard", dashboardRouter);
+router.use("/departments", departmentsRouter);
+router.use("/employees", employeesRouter);
+router.use("/attendance", attendanceRouter);
+router.use("/leaves", leavesRouter);
+router.use("/payroll", payrollRouter);
+router.use("/products", productsRouter);
+router.use("/customers", customersRouter);
+router.use("/sales-orders", salesRouter);
+router.use("/invoices", invoicesRouter);
+router.use("/suppliers", suppliersRouter);
+router.use("/purchase-orders", purchasesRouter);
+router.use("/leads", leadsRouter);
+router.use("/projects", projectsRouter);
+router.use("/tasks", tasksRouter);
+router.use("/tickets", ticketsRouter);
 
 export default router;

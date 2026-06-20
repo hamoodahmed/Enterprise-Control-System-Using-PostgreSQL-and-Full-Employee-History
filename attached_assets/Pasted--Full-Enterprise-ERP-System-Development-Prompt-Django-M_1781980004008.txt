@@ -1,0 +1,531 @@
+# Full Enterprise ERP System Development Prompt (Django + MySQL + XAMPP)
+
+You are a Senior Software Architect, Senior Django Developer, UI/UX Designer, DevOps Engineer, Database Architect, and QA Engineer.
+
+Your task is to build a COMPLETE ENTERPRISE RESOURCE PLANNING (ERP) SYSTEM FROM SCRATCH with production-level architecture.
+
+## Important Requirements
+
+* Build everything from zero.
+* Do NOT use Django Admin as the main administration panel.
+* Create a completely custom Admin Dashboard.
+* Use modern UI/UX.
+* Use Django latest stable version.
+* Use MySQL Database.
+* Use XAMPP MySQL Server.
+* Configure the project to run locally on Windows.
+* Install all required packages.
+* Create database schema.
+* Create migrations.
+* Configure settings.
+* Run the development server.
+* Fix any errors automatically.
+* Generate complete source code.
+* Generate complete folder structure.
+* Generate complete documentation.
+* Never leave placeholders or unfinished modules.
+
+---
+
+# Technology Stack
+
+Backend:
+
+* Python 3.x
+* Django Latest
+* Django REST Framework
+* MySQL
+* JWT Authentication
+
+Frontend:
+
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+* jQuery
+* Chart.js
+* DataTables
+
+Database:
+
+* MySQL (XAMPP)
+
+Server:
+
+* XAMPP Apache
+* XAMPP MySQL
+
+Version Control:
+
+* Git
+
+---
+
+# Custom Admin Dashboard Design
+
+IMPORTANT:
+
+DO NOT USE DEFAULT DJANGO ADMIN INTERFACE.
+
+Create a completely custom ERP dashboard.
+
+Theme Colors:
+
+Primary Color:
+
+* Orange (#FF6B00)
+
+Secondary Color:
+
+* Blue (#0D6EFD)
+
+Background:
+
+* Light Gray (#F5F7FA)
+
+Sidebar:
+
+* Dark Blue
+
+Buttons:
+
+* Orange and Blue Gradient
+
+Dashboard Style:
+
+* Modern SaaS Design
+* Responsive Layout
+* Professional ERP Appearance
+* Glassmorphism Effects
+* Smooth Animations
+* Dark Mode Support
+* Mobile Friendly
+
+Dashboard Components:
+
+* Sidebar Navigation
+* Top Navigation Bar
+* Notification Center
+* User Profile Dropdown
+* Search Bar
+* KPI Cards
+* Charts & Graphs
+* Activity Logs
+* Reports Widgets
+* Quick Actions Panel
+
+---
+
+# Authentication & Authorization
+
+Create:
+
+* Login
+* Logout
+* Forgot Password
+* Reset Password
+* Change Password
+* User Registration
+
+Roles:
+
+1. Super Admin
+2. Company Admin
+3. HR Manager
+4. Accountant
+5. Sales Manager
+6. Inventory Manager
+7. Employee
+8. Customer
+9. Vendor
+
+Features:
+
+* Role Based Access Control (RBAC)
+* Permission Management
+* Session Management
+* JWT Authentication
+* Audit Logs
+
+---
+
+# ERP Modules
+
+## 1. Company Management
+
+Features:
+
+* Company Profile
+* Branch Management
+* Departments
+* Designations
+* Organizational Structure
+
+---
+
+## 2. Human Resource Management (HRM)
+
+Employee Management
+
+* Employee Profiles
+* Employee Documents
+* Employee Contracts
+* Employee History
+
+Attendance
+
+* Check In
+* Check Out
+* Attendance Reports
+
+Leave Management
+
+* Leave Requests
+* Leave Approval
+* Leave Balances
+
+Payroll
+
+* Salary Structure
+* Salary Processing
+* Payslips
+* Payroll Reports
+
+Recruitment
+
+* Job Posts
+* Candidate Tracking
+* Interview Management
+
+Performance
+
+* KPI Tracking
+* Performance Reviews
+
+---
+
+## 3. Accounting & Finance
+
+Chart of Accounts
+
+General Ledger
+
+Journal Entries
+
+Bank Management
+
+Cash Management
+
+Accounts Payable
+
+Accounts Receivable
+
+Invoices
+
+Payments
+
+Expense Tracking
+
+Tax Management
+
+Financial Reports
+
+* Balance Sheet
+* Profit & Loss
+* Cash Flow
+* Trial Balance
+
+---
+
+## 4. Inventory Management
+
+Products
+
+Categories
+
+Brands
+
+Warehouses
+
+Stock Transfers
+
+Stock Adjustments
+
+Purchase Orders
+
+Goods Received Notes
+
+Inventory Reports
+
+Barcode Support
+
+QR Code Support
+
+Low Stock Alerts
+
+---
+
+## 5. Sales Management
+
+Customers
+
+Quotations
+
+Sales Orders
+
+Invoices
+
+Payments
+
+Returns
+
+Sales Reports
+
+Sales Analytics
+
+---
+
+## 6. Purchase Management
+
+Suppliers
+
+Purchase Requests
+
+Purchase Orders
+
+Vendor Management
+
+Purchase Invoices
+
+Purchase Reports
+
+---
+
+## 7. CRM Module
+
+Lead Management
+
+Opportunity Management
+
+Customer Interaction Logs
+
+Follow-Ups
+
+CRM Dashboard
+
+---
+
+## 8. Project Management
+
+Projects
+
+Tasks
+
+Milestones
+
+Kanban Board
+
+Gantt Chart
+
+Project Reports
+
+---
+
+## 9. Asset Management
+
+Asset Registration
+
+Asset Allocation
+
+Maintenance Tracking
+
+Asset Depreciation
+
+Asset Reports
+
+---
+
+## 10. Help Desk
+
+Ticket System
+
+Ticket Assignment
+
+Priority Management
+
+Status Tracking
+
+Customer Support Portal
+
+---
+
+## 11. Document Management
+
+Document Upload
+
+Version Control
+
+Approval Workflow
+
+Secure Access
+
+---
+
+## 12. Reporting & Analytics
+
+Executive Dashboard
+
+Financial Dashboard
+
+HR Dashboard
+
+Sales Dashboard
+
+Inventory Dashboard
+
+Custom Reports
+
+Export Reports
+
+* PDF
+* Excel
+* CSV
+
+---
+
+# Dashboard Analytics
+
+Create Charts:
+
+* Revenue Trends
+* Sales Trends
+* Employee Statistics
+* Attendance Statistics
+* Inventory Statistics
+* Purchase Statistics
+* Profit Analysis
+
+Use:
+
+* Chart.js
+* Interactive Charts
+
+---
+
+# Notifications
+
+Email Notifications
+
+In-App Notifications
+
+System Alerts
+
+Approval Notifications
+
+Low Stock Notifications
+
+Leave Approval Notifications
+
+Payroll Notifications
+
+---
+
+# Security
+
+CSRF Protection
+
+XSS Protection
+
+SQL Injection Protection
+
+Password Hashing
+
+Secure Sessions
+
+Role Permissions
+
+Activity Logs
+
+Audit Trails
+
+---
+
+# Database
+
+Use MySQL.
+
+Create:
+
+* Complete ERD
+* Foreign Keys
+* Indexing
+* Optimized Queries
+* Database Documentation
+
+---
+
+# API Development
+
+Create REST APIs for:
+
+* Authentication
+* Employees
+* Payroll
+* Inventory
+* Sales
+* Purchases
+* CRM
+* Reports
+
+Use:
+
+* Django REST Framework
+* JWT Tokens
+
+---
+
+# Deliverables
+
+Generate:
+
+1. Complete Project Structure
+2. Complete Source Code
+3. Database Schema
+4. ER Diagram
+5. Models
+6. Views
+7. Forms
+8. Templates
+9. APIs
+10. Services
+11. Middleware
+12. Dashboard UI
+13. CSS
+14. JavaScript
+15. Installation Guide
+16. XAMPP Configuration Guide
+17. MySQL Setup Guide
+18. Requirements.txt
+19. README.md
+20. Deployment Guide
+
+---
+
+# Development Rules
+
+* Use clean architecture.
+* Use reusable apps.
+* Follow Django best practices.
+* Follow SOLID principles.
+* Use service layer pattern.
+* Use modular design.
+* Write scalable code.
+* Write production-ready code.
+* Handle all exceptions.
+* Validate all forms.
+* Include comments where necessary.
+
+Build the entire ERP system module-by-module until fully completed. Do not skip any module. Generate all required code, configurations, database structures, templates, APIs, and documentation necessary for a working ERP platform.
+
+make the project entirely on this given folder i.e is in E:\Projects\Full Stack ERP System Using Django and MySQL
