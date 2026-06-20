@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "HJViRqLPUSCTKVU1xTyeF"
+uri = "file://README.md"
+type = "text"
+title = "NexusERP — Professional README.md"
